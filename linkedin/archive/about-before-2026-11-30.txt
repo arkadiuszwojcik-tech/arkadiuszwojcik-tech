@@ -1,0 +1,29 @@
+I lead the E&I QA/QS team for Ineltron Solutions on the CCGT Ostrołęka project, drawing on more than 20 years of experience in electrical engineering and industrial automation.
+
+My current scope covers electrical systems, instrumentation, field devices, cable installations and PLC-controlled equipment across multiple areas of a large-scale CCGT power generation project.
+
+I work with modern Siemens redundant PLC systems, combining electrical QA/QC and commissioning activities with automation engineering, system analysis, troubleshooting and industrial network integration.
+
+I also develop structured PLC solutions for field sensors and industrial network devices, strengthening my expertise in Siemens programming, reusable software architecture and system integration.
+
+My industrial automation background enables me to evaluate installations not only from a quality and compliance perspective, but also in relation to control system functionality, process requirements and commissioning readiness.
+
+Core expertise:
+• Electrical QA/QC and installation verification
+ • Commissioning readiness and system handover
+ • Cable installation, termination and compliance
+ • Technical documentation and electrical drawing review
+ • Siemens TIA Portal and CODESYS
+ • PLC, HMI and SCADA systems
+ • PROFINET, PROFIBUS and Modbus TCP/RTU
+ • Field sensor and industrial network integration
+ • Edge Computing and Industrial Linux
+ • Industrial data acquisition and digitalization
+
+Throughout my career, I have worked across industrial automation, electrical engineering and digital transformation projects, delivering scalable, maintainable and practical solutions for industrial facilities.
+
+I combine hands-on engineering expertise with structured quality processes to improve installation quality, documentation accuracy, commissioning efficiency and overall project delivery.
+
+Open to international B2B cooperation in electrical QA/QC, commissioning, industrial automation, power generation and data center projects.
+
+Ready to relocate and be based at project locations wherever required, across Europe and internationally.
